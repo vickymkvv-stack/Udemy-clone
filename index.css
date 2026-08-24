@@ -16,8 +16,10 @@
             display: flex;
             align-items: center;
             gap: 20px;
-            padding: 0 35px;
-            border-bottom: 1px solid #ddd;
+            padding: 35px;
+            border-bottom: 1px solid white;
+            position: sticky;
+            top: 0;
             background: white;
         }
 
@@ -26,18 +28,35 @@
             font-weight: 800;
             color: #a435f0;
             text-decoration: none;
+            position: sticky;
+            animation-name: zoom;
+            animation-duration: 2s;
+            opacity: 0;
+            animation-fill-mode: forwards;
+        }
+        @keyframes zoom {
+            0% {
+                transform: scale(0);
+                opacity: 0;
+            }
+            100% {
+                transform: scale(1);
+                opacity: 1;
+            }
         }
 
         .explore {
             font-size: 14px;
             cursor: pointer;
             white-space: nowrap;
+            position: sticky;
         }
 
         .search {
             flex: 1;
             max-width: 600px;
             position: relative;
+            position: sticky;
         }
 
         .search input {
@@ -48,6 +67,7 @@
             padding: 0 45px;
             font-size: 14px;
             outline: none;
+            position: sticky;
         }
 
         .search-icon {
@@ -55,6 +75,7 @@
             left: 17px;
             top: 14px;
             font-size: 17px;
+            position: sticky;
         }
 
         .nav-links {
@@ -62,6 +83,7 @@
             align-items: center;
             gap: 18px;
             margin-left: auto;
+            position: sticky;
         }
 
         .nav-links a {
@@ -69,6 +91,7 @@
             text-decoration: none;
             font-size: 13px;
             white-space: nowrap;
+            position: sticky;
         }
 
         .nav-links a:hover {
@@ -98,7 +121,7 @@
             justify-content: center;
             gap: 35px;
             padding: 15px;
-            border-bottom: 1px solid #ddd;
+            border-bottom: 1px solid white;
             box-shadow: 0 2px 5px rgba(0,0,0,0.08);
         }
 
@@ -110,6 +133,10 @@
 
         .menu a:hover {
             color: #a435f0;
+            transition: 2s;
+            background-color: transparent;
+            color: black; 
+            border: 1px solid #a435f0;
         }
 
         /* ================= HERO ================= */
